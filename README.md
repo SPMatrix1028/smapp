@@ -1,4 +1,4 @@
-# Project Name: EduQuest
+# Project Name: SMAPP
 
 <h3 align="center">
 Streamline school management, class organization, and add students and faculty.<br>
